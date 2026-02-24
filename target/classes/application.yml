@@ -1,0 +1,25 @@
+app:
+  jwt:
+    # Default secret for local/dev; in prod or Docker, override via JWT_SECRET env var.
+    secret: ${JWT_SECRET:your-super-secret-jwt-key-change-me-please}
+    # 24 hours in milliseconds
+    expiration-ms: 86400000
+
+spring:
+  datasource:
+    # Local dev: in-memory H2 database
+    url: jdbc:h2:mem:knowledgebase;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.H2Dialect
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
