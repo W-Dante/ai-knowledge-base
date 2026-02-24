@@ -2,6 +2,8 @@
 
 A Spring Boot REST API that helps you store, organize, and rediscover personal notes using **AI-powered semantic search**, **auto-linking**, and **daily summarisation workflows**.
 
+<img width="1460" height="850" alt="image" src="https://github.com/user-attachments/assets/fc6377dd-c47f-4b3c-9e52-ef43271de04d" />
+
 ---
 
 ## ✨ Features
